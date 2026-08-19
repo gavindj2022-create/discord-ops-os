@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+logs/
+backups/
+_snapshots/
+council_logs/
+state/
+.pytest_cache/
+.deps/
